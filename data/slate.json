@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-07T19:15:39+00:00",
+ "generated": "2026-11-08T19:21:07+00:00",
  "slate_date": "2026-11-08",
  "slate_end": "2026-12-07",
  "games": [
@@ -8,13 +8,13 @@
    "week": 9,
    "date": "Sun Nov 8",
    "date_iso": "2026-11-08",
-   "away": "CIN",
-   "home": "ATL",
-   "elo_away": 1560.7,
-   "elo_home": 1458.0,
-   "p_home": 35.6,
-   "neutral": true,
-   "spread_line": -3.5,
+   "away": "DEN",
+   "home": "CAR",
+   "elo_away": 1632.6,
+   "elo_home": 1430.3,
+   "p_home": 28.5,
+   "neutral": false,
+   "spread_line": -3.0,
    "mkt_p": null
   },
   {
@@ -56,7 +56,7 @@
    "elo_home": 1619.4,
    "p_home": 81.9,
    "neutral": false,
-   "spread_line": 10.0,
+   "spread_line": 8.5,
    "mkt_p": null
   },
   {
@@ -70,7 +70,7 @@
    "elo_home": 1392.6,
    "p_home": 33.6,
    "neutral": false,
-   "spread_line": -6.0,
+   "spread_line": -5.5,
    "mkt_p": null
   },
   {
@@ -112,7 +112,7 @@
    "elo_home": 1410.4,
    "p_home": 53.8,
    "neutral": false,
-   "spread_line": 3.5,
+   "spread_line": 4.5,
    "mkt_p": null
   },
   {
@@ -162,20 +162,6 @@
    "week": 9,
    "date": "Sun Nov 8",
    "date_iso": "2026-11-08",
-   "away": "DEN",
-   "home": "CAR",
-   "elo_away": 1632.6,
-   "elo_home": 1430.3,
-   "p_home": 28.5,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 9,
-   "date": "Sun Nov 8",
-   "date_iso": "2026-11-08",
    "away": "NYG",
    "home": "PHI",
    "elo_away": 1461.4,
@@ -210,7 +196,7 @@
    "elo_home": 1461.4,
    "p_home": 57.2,
    "neutral": false,
-   "spread_line": 1.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -224,7 +210,7 @@
    "elo_home": 1305.1,
    "p_home": 18.4,
    "neutral": false,
-   "spread_line": -10.0,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -235,10 +221,10 @@
    "away": "PIT",
    "home": "CIN",
    "elo_away": 1574.0,
-   "elo_home": 1560.7,
-   "p_home": 48.6,
+   "elo_home": 1580.4,
+   "p_home": 51.2,
    "neutral": false,
-   "spread_line": 3.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -252,7 +238,7 @@
    "elo_home": 1443.8,
    "p_home": 30.3,
    "neutral": false,
-   "spread_line": -3.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -280,7 +266,7 @@
    "elo_home": 1394.4,
    "p_home": 30.2,
    "neutral": false,
-   "spread_line": -7.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -294,49 +280,7 @@
    "elo_home": 1343.9,
    "p_home": 18.6,
    "neutral": false,
-   "spread_line": -7.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 10,
-   "date": "Sun Nov 15",
-   "date_iso": "2026-11-15",
-   "away": "KC",
-   "home": "ATL",
-   "elo_away": 1547.6,
-   "elo_home": 1458.0,
-   "p_home": 41.6,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 10,
-   "date": "Sun Nov 15",
-   "date_iso": "2026-11-15",
-   "away": "MIA",
-   "home": "IND",
-   "elo_away": 1374.0,
-   "elo_home": 1403.3,
-   "p_home": 58.5,
-   "neutral": false,
-   "spread_line": 2.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 10,
-   "date": "Sun Nov 15",
-   "date_iso": "2026-11-15",
-   "away": "MIN",
-   "home": "GB",
-   "elo_away": 1613.5,
-   "elo_home": 1538.8,
-   "p_home": 44.8,
-   "neutral": false,
-   "spread_line": 3.0,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -350,7 +294,49 @@
    "elo_home": 1442.3,
    "p_home": 44.2,
    "neutral": false,
-   "spread_line": -4.5,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 10,
+   "date": "Sun Nov 15",
+   "date_iso": "2026-11-15",
+   "away": "MIA",
+   "home": "IND",
+   "elo_away": 1374.0,
+   "elo_home": 1403.3,
+   "p_home": 58.5,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 10,
+   "date": "Sun Nov 15",
+   "date_iso": "2026-11-15",
+   "away": "MIN",
+   "home": "GB",
+   "elo_away": 1613.5,
+   "elo_home": 1538.8,
+   "p_home": 44.8,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 10,
+   "date": "Sun Nov 15",
+   "date_iso": "2026-11-15",
+   "away": "KC",
+   "home": "ATL",
+   "elo_away": 1547.6,
+   "elo_home": 1438.3,
+   "p_home": 38.9,
+   "neutral": false,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -364,7 +350,7 @@
    "elo_home": 1574.1,
    "p_home": 46.3,
    "neutral": true,
-   "spread_line": -1.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -378,7 +364,7 @@
    "elo_home": 1410.4,
    "p_home": 51.4,
    "neutral": false,
-   "spread_line": -1.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -392,7 +378,7 @@
    "elo_home": 1476.0,
    "p_home": 67.4,
    "neutral": false,
-   "spread_line": 1.5,
+   "spread_line": null,
    "mkt_p": null
   },
   {
@@ -570,9 +556,9 @@
    "date_iso": "2026-11-23",
    "away": "CIN",
    "home": "WAS",
-   "elo_away": 1560.7,
+   "elo_away": 1580.4,
    "elo_home": 1436.2,
-   "p_home": 38.4,
+   "p_home": 35.8,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -710,9 +696,9 @@
    "date_iso": "2026-11-29",
    "away": "ATL",
    "home": "MIN",
-   "elo_away": 1458.0,
+   "elo_away": 1438.3,
    "elo_home": 1613.5,
-   "p_home": 71.3,
+   "p_home": 73.6,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -767,8 +753,8 @@
    "away": "NO",
    "home": "CIN",
    "elo_away": 1410.4,
-   "elo_home": 1560.7,
-   "p_home": 73.5,
+   "elo_home": 1580.4,
+   "p_home": 75.6,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -934,9 +920,9 @@
    "date_iso": "2026-12-06",
    "away": "CIN",
    "home": "CLE",
-   "elo_away": 1560.7,
+   "elo_away": 1580.4,
    "elo_home": 1442.3,
-   "p_home": 38.8,
+   "p_home": 36.4,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -963,8 +949,8 @@
    "away": "DET",
    "home": "ATL",
    "elo_away": 1574.1,
-   "elo_home": 1458.0,
-   "p_home": 36.3,
+   "elo_home": 1438.3,
+   "p_home": 33.8,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -1036,16 +1022,16 @@
    "elo": 1586.4
   },
   {
+   "team": "CIN",
+   "elo": 1580.4
+  },
+  {
    "team": "DET",
    "elo": 1574.1
   },
   {
    "team": "PIT",
    "elo": 1574.0
-  },
-  {
-   "team": "CIN",
-   "elo": 1560.7
   },
   {
    "team": "KC",
@@ -1072,16 +1058,16 @@
    "elo": 1461.4
   },
   {
-   "team": "ATL",
-   "elo": 1458.0
-  },
-  {
    "team": "DAL",
    "elo": 1443.8
   },
   {
    "team": "CLE",
    "elo": 1442.3
+  },
+  {
+   "team": "ATL",
+   "elo": 1438.3
   },
   {
    "team": "WAS",
@@ -1129,9 +1115,9 @@
   }
  ],
  "edges": [],
- "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-11-07T19:15:38+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
+ "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-11-08T19:21:06+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
  "odds_status": {
-  "checked": "2026-11-07T19:15:38+00:00",
+  "checked": "2026-11-08T19:21:06+00:00",
   "ok": false,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "rows": null,
@@ -1146,7 +1132,7 @@
   "source": "nflverse",
   "error": null,
   "rows": 7548,
-  "last_scored": "2026-11-05",
+  "last_scored": "2026-11-08",
   "last_scheduled": "2027-01-10",
   "dropped_franchises": [
    "OAK",
@@ -1155,10 +1141,10 @@
   ]
  },
  "backtest": {
-  "n": 4471,
+  "n": 4472,
   "acc": 64.9,
   "brier": 0.2203,
-  "n_mkt": 4470,
+  "n_mkt": 4471,
   "market_acc": 66.4,
   "acc_mkt": 64.9,
   "n_disagree": 700,
@@ -1166,17 +1152,17 @@
   "market_right_in_disagree": 54.9
  },
  "cal": {
-  "n": 121,
+  "n": 122,
   "ties": 1,
   "weeks": 9,
-  "acc": 62.0,
-  "brier": 0.2235,
+  "acc": 62.3,
+  "brier": 0.2227,
   "buckets": [
    {
     "bucket": "0-40",
-    "n": 25,
-    "pred": 32.9,
-    "actual": 28.0
+    "n": 26,
+    "pred": 33.0,
+    "actual": 26.9
    },
    {
     "bucket": "40-50",
@@ -1198,20 +1184,20 @@
    }
   ],
   "market": {
-   "n": 121,
-   "acc": 68.6,
-   "model_acc": 62.0,
+   "n": 122,
+   "acc": 68.9,
+   "model_acc": 62.3,
    "disagree_n": 26,
    "disagree_model_right": 34.6,
    "disagree_market_right": 65.4
   },
   "first_vs_final": {
-   "n": 121,
-   "first_acc": 63.64,
-   "final_acc": 61.98,
+   "n": 122,
+   "first_acc": 63.93,
+   "final_acc": 62.3,
    "first_brier": 0.2252,
-   "final_brier": 0.2235,
-   "n_moved": 119
+   "final_brier": 0.2227,
+   "n_moved": 120
   }
  }
 }
