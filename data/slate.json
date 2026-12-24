@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:27:42+00:00",
+ "generated": "2026-12-24T20:28:31+00:00",
  "slate_date": "2026-12-24",
  "slate_end": "2027-01-10",
  "games": [
@@ -14,7 +14,7 @@
    "elo_home": 1372.2,
    "p_home": 36.8,
    "neutral": false,
-   "spread_line": -7.0,
+   "spread_line": -6.5,
    "mkt_p": null
   },
   {
@@ -70,7 +70,7 @@
    "elo_home": 1381.9,
    "p_home": 31.5,
    "neutral": false,
-   "spread_line": -7.0,
+   "spread_line": -7.5,
    "mkt_p": null
   },
   {
@@ -140,7 +140,7 @@
    "elo_home": 1401.0,
    "p_home": 32.5,
    "neutral": false,
-   "spread_line": 2.5,
+   "spread_line": 3.0,
    "mkt_p": null
   },
   {
@@ -210,7 +210,7 @@
    "elo_home": 1389.9,
    "p_home": 65.0,
    "neutral": false,
-   "spread_line": 6.0,
+   "spread_line": 6.5,
    "mkt_p": null
   },
   {
@@ -807,9 +807,9 @@
   }
  ],
  "edges": [],
- "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-12-23T20:27:40+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
+ "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-12-24T20:28:31+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
  "odds_status": {
-  "checked": "2026-12-23T20:27:40+00:00",
+  "checked": "2026-12-24T20:28:31+00:00",
   "ok": false,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "rows": null,
