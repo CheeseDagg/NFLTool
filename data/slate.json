@@ -1,218 +1,8 @@
 {
- "generated": "2026-12-25T20:25:16+00:00",
- "slate_date": "2026-12-25",
+ "generated": "2026-12-29T00:04:47+00:00",
+ "slate_date": "2026-12-31",
  "slate_end": "2027-01-10",
  "games": [
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Fri Dec 25",
-   "date_iso": "2026-12-25",
-   "away": "GB",
-   "home": "CHI",
-   "elo_away": 1543.1,
-   "elo_home": 1660.3,
-   "p_home": 68.6,
-   "neutral": false,
-   "spread_line": 3.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Fri Dec 25",
-   "date_iso": "2026-12-25",
-   "away": "BUF",
-   "home": "DEN",
-   "elo_away": 1718.5,
-   "elo_home": 1623.8,
-   "p_home": 40.2,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Fri Dec 25",
-   "date_iso": "2026-12-25",
-   "away": "LA",
-   "home": "SEA",
-   "elo_away": 1599.7,
-   "elo_home": 1669.2,
-   "p_home": 63.0,
-   "neutral": false,
-   "spread_line": 3.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sat Dec 26",
-   "date_iso": "2026-12-26",
-   "away": "CIN",
-   "home": "IND",
-   "elo_away": 1547.1,
-   "elo_home": 1381.9,
-   "p_home": 31.4,
-   "neutral": false,
-   "spread_line": -8.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sat Dec 26",
-   "date_iso": "2026-12-26",
-   "away": "WAS",
-   "home": "MIN",
-   "elo_away": 1449.8,
-   "elo_home": 1607.6,
-   "p_home": 74.6,
-   "neutral": false,
-   "spread_line": 7.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "JAX",
-   "home": "DAL",
-   "elo_away": 1641.6,
-   "elo_home": 1428.5,
-   "p_home": 25.8,
-   "neutral": false,
-   "spread_line": -3.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "SF",
-   "home": "KC",
-   "elo_away": 1721.6,
-   "elo_home": 1569.6,
-   "p_home": 31.1,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "CAR",
-   "home": "PIT",
-   "elo_away": 1525.2,
-   "elo_home": 1554.3,
-   "p_home": 58.4,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "NE",
-   "home": "NYJ",
-   "elo_away": 1576.1,
-   "elo_home": 1401.0,
-   "p_home": 32.4,
-   "neutral": false,
-   "spread_line": 3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "TEN",
-   "home": "LV",
-   "elo_away": 1329.3,
-   "elo_home": 1360.9,
-   "p_home": 58.7,
-   "neutral": false,
-   "spread_line": 3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "LAC",
-   "home": "MIA",
-   "elo_away": 1381.4,
-   "elo_home": 1297.1,
-   "p_home": 40.5,
-   "neutral": false,
-   "spread_line": -4.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "CLE",
-   "home": "BAL",
-   "elo_away": 1472.7,
-   "elo_home": 1428.6,
-   "p_home": 48.1,
-   "neutral": false,
-   "spread_line": 3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "TB",
-   "home": "ATL",
-   "elo_away": 1423.0,
-   "elo_home": 1384.9,
-   "p_home": 48.9,
-   "neutral": false,
-   "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Sun Dec 27",
-   "date_iso": "2026-12-27",
-   "away": "ARI",
-   "home": "NO",
-   "elo_away": 1312.0,
-   "elo_home": 1389.9,
-   "p_home": 65.0,
-   "neutral": false,
-   "spread_line": 6.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 16,
-   "date": "Mon Dec 28",
-   "date_iso": "2026-12-28",
-   "away": "NYG",
-   "home": "DET",
-   "elo_away": 1494.0,
-   "elo_home": 1643.2,
-   "p_home": 73.7,
-   "neutral": false,
-   "spread_line": 6.0,
-   "mkt_p": null
-  },
   {
    "season": 2026,
    "week": 17,
@@ -220,23 +10,9 @@
    "date_iso": "2026-12-31",
    "away": "BAL",
    "home": "CIN",
-   "elo_away": 1428.6,
-   "elo_home": 1547.1,
-   "p_home": 68.7,
-   "neutral": false,
-   "spread_line": 7.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sat Jan 2",
-   "date_iso": "2027-01-02",
-   "away": "WAS",
-   "home": "JAX",
-   "elo_away": 1449.8,
-   "elo_home": 1641.6,
-   "p_home": 77.7,
+   "elo_away": 1443.2,
+   "elo_home": 1564.5,
+   "p_home": 69.1,
    "neutral": false,
    "spread_line": 7.5,
    "mkt_p": null
@@ -246,13 +22,27 @@
    "week": 17,
    "date": "Sat Jan 2",
    "date_iso": "2027-01-02",
+   "away": "WAS",
+   "home": "JAX",
+   "elo_away": 1483.7,
+   "elo_home": 1650.9,
+   "p_home": 75.2,
+   "neutral": false,
+   "spread_line": 7.0,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sat Jan 2",
+   "date_iso": "2027-01-02",
    "away": "KC",
    "home": "LAC",
-   "elo_away": 1569.6,
-   "elo_home": 1381.4,
-   "p_home": 30.5,
+   "elo_away": 1606.2,
+   "elo_home": 1390.0,
+   "p_home": 27.6,
    "neutral": false,
-   "spread_line": -7.5,
+   "spread_line": -7.0,
    "mkt_p": null
   },
   {
@@ -260,13 +50,13 @@
    "week": 17,
    "date": "Sun Jan 3",
    "date_iso": "2027-01-03",
-   "away": "PIT",
-   "home": "TEN",
-   "elo_away": 1554.3,
-   "elo_home": 1329.3,
-   "p_home": 24.5,
+   "away": "NO",
+   "home": "ATL",
+   "elo_away": 1411.8,
+   "elo_home": 1356.9,
+   "p_home": 46.7,
    "neutral": false,
-   "spread_line": -2.5,
+   "spread_line": -3.0,
    "mkt_p": null
   },
   {
@@ -274,11 +64,81 @@
    "week": 17,
    "date": "Sun Jan 3",
    "date_iso": "2027-01-03",
-   "away": "DEN",
-   "home": "NE",
-   "elo_away": 1623.8,
-   "elo_home": 1576.1,
-   "p_home": 46.2,
+   "away": "SEA",
+   "home": "CAR",
+   "elo_away": 1683.4,
+   "elo_home": 1553.9,
+   "p_home": 35.0,
+   "neutral": false,
+   "spread_line": -3.0,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "IND",
+   "home": "CLE",
+   "elo_away": 1364.5,
+   "elo_home": 1458.1,
+   "p_home": 66.5,
+   "neutral": false,
+   "spread_line": 4.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "NYG",
+   "home": "DAL",
+   "elo_away": 1494.0,
+   "elo_home": 1419.3,
+   "p_home": 44.7,
+   "neutral": false,
+   "spread_line": 3.0,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "BUF",
+   "home": "MIA",
+   "elo_away": 1731.1,
+   "elo_home": 1288.5,
+   "p_home": 10.1,
+   "neutral": false,
+   "spread_line": -16.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "MIN",
+   "home": "NYJ",
+   "elo_away": 1573.6,
+   "elo_home": 1453.8,
+   "p_home": 36.8,
+   "neutral": false,
+   "spread_line": -4.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "LA",
+   "home": "TB",
+   "elo_away": 1585.6,
+   "elo_home": 1451.0,
+   "p_home": 34.3,
    "neutral": false,
    "spread_line": -3.5,
    "mkt_p": null
@@ -288,13 +148,27 @@
    "week": 17,
    "date": "Sun Jan 3",
    "date_iso": "2027-01-03",
-   "away": "PHI",
-   "home": "SF",
-   "elo_away": 1360.9,
-   "elo_home": 1721.6,
-   "p_home": 89.8,
+   "away": "PIT",
+   "home": "TEN",
+   "elo_away": 1525.6,
+   "elo_home": 1313.6,
+   "p_home": 25.9,
    "neutral": false,
-   "spread_line": 16.5,
+   "spread_line": -1.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "LV",
+   "home": "ARI",
+   "elo_away": 1376.6,
+   "elo_home": 1290.1,
+   "p_home": 41.9,
+   "neutral": false,
+   "spread_line": -5.5,
    "mkt_p": null
   },
   {
@@ -305,10 +179,10 @@
    "away": "DET",
    "home": "CHI",
    "elo_away": 1643.2,
-   "elo_home": 1660.3,
-   "p_home": 57.5,
+   "elo_home": 1666.4,
+   "p_home": 58.3,
    "neutral": false,
-   "spread_line": null,
+   "spread_line": 4.5,
    "mkt_p": null
   },
   {
@@ -316,111 +190,27 @@
    "week": 17,
    "date": "Sun Jan 3",
    "date_iso": "2027-01-03",
-   "away": "LV",
-   "home": "ARI",
+   "away": "PHI",
+   "home": "SF",
    "elo_away": 1360.9,
-   "elo_home": 1312.0,
-   "p_home": 47.2,
+   "elo_home": 1685.0,
+   "p_home": 87.7,
+   "neutral": false,
+   "spread_line": 17.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 17,
+   "date": "Sun Jan 3",
+   "date_iso": "2027-01-03",
+   "away": "DEN",
+   "home": "NE",
+   "elo_away": 1611.2,
+   "elo_home": 1523.3,
+   "p_home": 40.6,
    "neutral": false,
    "spread_line": -3.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "LA",
-   "home": "TB",
-   "elo_away": 1599.7,
-   "elo_home": 1423.0,
-   "p_home": 29.0,
-   "neutral": false,
-   "spread_line": -4.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "MIN",
-   "home": "NYJ",
-   "elo_away": 1607.6,
-   "elo_home": 1401.0,
-   "p_home": 26.1,
-   "neutral": false,
-   "spread_line": -3.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "BUF",
-   "home": "MIA",
-   "elo_away": 1718.5,
-   "elo_home": 1297.1,
-   "p_home": 11.2,
-   "neutral": false,
-   "spread_line": -15.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "NYG",
-   "home": "DAL",
-   "elo_away": 1494.0,
-   "elo_home": 1428.5,
-   "p_home": 45.9,
-   "neutral": false,
-   "spread_line": 2.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "IND",
-   "home": "CLE",
-   "elo_away": 1381.9,
-   "elo_home": 1472.7,
-   "p_home": 66.1,
-   "neutral": false,
-   "spread_line": 6.0,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "SEA",
-   "home": "CAR",
-   "elo_away": 1669.2,
-   "elo_home": 1525.2,
-   "p_home": 33.1,
-   "neutral": false,
-   "spread_line": -3.5,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 17,
-   "date": "Sun Jan 3",
-   "date_iso": "2027-01-03",
-   "away": "NO",
-   "home": "ATL",
-   "elo_away": 1389.9,
-   "elo_home": 1384.9,
-   "p_home": 53.2,
-   "neutral": false,
-   "spread_line": 1.5,
    "mkt_p": null
   },
   {
@@ -431,8 +221,22 @@
    "away": "HOU",
    "home": "GB",
    "elo_away": 1511.5,
-   "elo_home": 1543.1,
-   "p_home": 58.1,
+   "elo_home": 1537.0,
+   "p_home": 57.3,
+   "neutral": false,
+   "spread_line": 3.5,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 18,
+   "date": "Sun Jan 10",
+   "date_iso": "2027-01-10",
+   "away": "SF",
+   "home": "ARI",
+   "elo_away": 1685.0,
+   "elo_home": 1290.1,
+   "p_home": 13.1,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -442,11 +246,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "TB",
-   "home": "NO",
-   "elo_away": 1423.0,
-   "elo_home": 1389.9,
-   "p_home": 49.5,
+   "away": "PIT",
+   "home": "BAL",
+   "elo_away": 1525.6,
+   "elo_home": 1443.2,
+   "p_home": 44.7,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -456,11 +260,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "MIA",
-   "home": "NE",
-   "elo_away": 1297.1,
-   "elo_home": 1576.1,
-   "p_home": 83.2,
+   "away": "NYJ",
+   "home": "BUF",
+   "elo_away": 1453.8,
+   "elo_home": 1731.1,
+   "p_home": 83.1,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -470,11 +274,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "CHI",
-   "home": "MIN",
-   "elo_away": 1660.3,
-   "elo_home": 1607.6,
-   "p_home": 47.0,
+   "away": "ATL",
+   "home": "CAR",
+   "elo_away": 1356.9,
+   "elo_home": 1553.9,
+   "p_home": 76.4,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -484,11 +288,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "SEA",
-   "home": "LA",
-   "elo_away": 1669.2,
-   "elo_home": 1599.7,
-   "p_home": 44.8,
+   "away": "CLE",
+   "home": "CIN",
+   "elo_away": 1458.1,
+   "elo_home": 1564.5,
+   "p_home": 68.3,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -498,11 +302,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "LV",
-   "home": "KC",
-   "elo_away": 1360.9,
-   "elo_home": 1569.6,
-   "p_home": 77.8,
+   "away": "LAC",
+   "home": "DEN",
+   "elo_away": 1390.0,
+   "elo_home": 1611.2,
+   "p_home": 78.2,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -512,11 +316,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "JAX",
-   "home": "IND",
-   "elo_away": 1641.6,
-   "elo_home": 1381.9,
-   "p_home": 22.9,
+   "away": "DET",
+   "home": "GB",
+   "elo_away": 1643.2,
+   "elo_home": 1537.0,
+   "p_home": 39.7,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -528,9 +332,9 @@
    "date_iso": "2027-01-10",
    "away": "TEN",
    "home": "HOU",
-   "elo_away": 1329.3,
+   "elo_away": 1313.6,
    "elo_home": 1511.5,
-   "p_home": 74.6,
+   "p_home": 76.1,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -540,11 +344,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "CLE",
-   "home": "CIN",
-   "elo_away": 1472.7,
-   "elo_home": 1547.1,
-   "p_home": 64.6,
+   "away": "JAX",
+   "home": "IND",
+   "elo_away": 1650.9,
+   "elo_home": 1364.5,
+   "p_home": 20.6,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -554,11 +358,67 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "LAC",
-   "home": "DEN",
-   "elo_away": 1381.4,
-   "elo_home": 1623.8,
-   "p_home": 80.0,
+   "away": "LV",
+   "home": "KC",
+   "elo_away": 1376.6,
+   "elo_home": 1606.2,
+   "p_home": 79.6,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 18,
+   "date": "Sun Jan 10",
+   "date_iso": "2027-01-10",
+   "away": "SEA",
+   "home": "LA",
+   "elo_away": 1683.4,
+   "elo_home": 1585.6,
+   "p_home": 41.3,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 18,
+   "date": "Sun Jan 10",
+   "date_iso": "2027-01-10",
+   "away": "CHI",
+   "home": "MIN",
+   "elo_away": 1666.4,
+   "elo_home": 1573.6,
+   "p_home": 41.9,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 18,
+   "date": "Sun Jan 10",
+   "date_iso": "2027-01-10",
+   "away": "MIA",
+   "home": "NE",
+   "elo_away": 1288.5,
+   "elo_home": 1523.3,
+   "p_home": 79.7,
+   "neutral": false,
+   "spread_line": null,
+   "mkt_p": null
+  },
+  {
+   "season": 2026,
+   "week": 18,
+   "date": "Sun Jan 10",
+   "date_iso": "2027-01-10",
+   "away": "TB",
+   "home": "NO",
+   "elo_away": 1451.0,
+   "elo_home": 1411.8,
+   "p_home": 48.8,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -582,81 +442,11 @@
    "week": 18,
    "date": "Sun Jan 10",
    "date_iso": "2027-01-10",
-   "away": "ATL",
-   "home": "CAR",
-   "elo_away": 1384.9,
-   "elo_home": 1525.2,
-   "p_home": 70.7,
-   "neutral": false,
-   "spread_line": null,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 18,
-   "date": "Sun Jan 10",
-   "date_iso": "2027-01-10",
-   "away": "NYJ",
-   "home": "BUF",
-   "elo_away": 1401.0,
-   "elo_home": 1718.5,
-   "p_home": 85.8,
-   "neutral": false,
-   "spread_line": null,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 18,
-   "date": "Sun Jan 10",
-   "date_iso": "2027-01-10",
-   "away": "PIT",
-   "home": "BAL",
-   "elo_away": 1554.3,
-   "elo_home": 1428.6,
-   "p_home": 39.3,
-   "neutral": false,
-   "spread_line": null,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 18,
-   "date": "Sun Jan 10",
-   "date_iso": "2027-01-10",
-   "away": "SF",
-   "home": "ARI",
-   "elo_away": 1721.6,
-   "elo_home": 1312.0,
-   "p_home": 12.2,
-   "neutral": false,
-   "spread_line": null,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 18,
-   "date": "Sun Jan 10",
-   "date_iso": "2027-01-10",
-   "away": "DET",
-   "home": "GB",
-   "elo_away": 1643.2,
-   "elo_home": 1543.1,
-   "p_home": 40.5,
-   "neutral": false,
-   "spread_line": null,
-   "mkt_p": null
-  },
-  {
-   "season": 2026,
-   "week": 18,
-   "date": "Sun Jan 10",
-   "date_iso": "2027-01-10",
    "away": "DAL",
    "home": "WAS",
-   "elo_away": 1428.5,
-   "elo_home": 1449.8,
-   "p_home": 57.0,
+   "elo_away": 1419.3,
+   "elo_home": 1483.7,
+   "p_home": 62.4,
    "neutral": false,
    "spread_line": null,
    "mkt_p": null
@@ -664,64 +454,64 @@
  ],
  "ratings": [
   {
-   "team": "SF",
-   "elo": 1721.6
+   "team": "BUF",
+   "elo": 1731.1
   },
   {
-   "team": "BUF",
-   "elo": 1718.5
+   "team": "SF",
+   "elo": 1685.0
   },
   {
    "team": "SEA",
-   "elo": 1669.2
+   "elo": 1683.4
   },
   {
    "team": "CHI",
-   "elo": 1660.3
+   "elo": 1666.4
+  },
+  {
+   "team": "JAX",
+   "elo": 1650.9
   },
   {
    "team": "DET",
    "elo": 1643.2
   },
   {
-   "team": "JAX",
-   "elo": 1641.6
-  },
-  {
    "team": "DEN",
-   "elo": 1623.8
-  },
-  {
-   "team": "MIN",
-   "elo": 1607.6
-  },
-  {
-   "team": "LA",
-   "elo": 1599.7
-  },
-  {
-   "team": "NE",
-   "elo": 1576.1
+   "elo": 1611.2
   },
   {
    "team": "KC",
-   "elo": 1569.6
+   "elo": 1606.2
   },
   {
-   "team": "PIT",
-   "elo": 1554.3
+   "team": "LA",
+   "elo": 1585.6
+  },
+  {
+   "team": "MIN",
+   "elo": 1573.6
   },
   {
    "team": "CIN",
-   "elo": 1547.1
-  },
-  {
-   "team": "GB",
-   "elo": 1543.1
+   "elo": 1564.5
   },
   {
    "team": "CAR",
-   "elo": 1525.2
+   "elo": 1553.9
+  },
+  {
+   "team": "GB",
+   "elo": 1537.0
+  },
+  {
+   "team": "PIT",
+   "elo": 1525.6
+  },
+  {
+   "team": "NE",
+   "elo": 1523.3
   },
   {
    "team": "HOU",
@@ -732,70 +522,70 @@
    "elo": 1494.0
   },
   {
-   "team": "CLE",
-   "elo": 1472.7
-  },
-  {
    "team": "WAS",
-   "elo": 1449.8
+   "elo": 1483.7
   },
   {
-   "team": "BAL",
-   "elo": 1428.6
-  },
-  {
-   "team": "DAL",
-   "elo": 1428.5
-  },
-  {
-   "team": "TB",
-   "elo": 1423.0
+   "team": "CLE",
+   "elo": 1458.1
   },
   {
    "team": "NYJ",
-   "elo": 1401.0
+   "elo": 1453.8
+  },
+  {
+   "team": "TB",
+   "elo": 1451.0
+  },
+  {
+   "team": "BAL",
+   "elo": 1443.2
+  },
+  {
+   "team": "DAL",
+   "elo": 1419.3
   },
   {
    "team": "NO",
-   "elo": 1389.9
-  },
-  {
-   "team": "ATL",
-   "elo": 1384.9
-  },
-  {
-   "team": "IND",
-   "elo": 1381.9
+   "elo": 1411.8
   },
   {
    "team": "LAC",
-   "elo": 1381.4
+   "elo": 1390.0
+  },
+  {
+   "team": "LV",
+   "elo": 1376.6
+  },
+  {
+   "team": "IND",
+   "elo": 1364.5
   },
   {
    "team": "PHI",
    "elo": 1360.9
   },
   {
-   "team": "LV",
-   "elo": 1360.9
+   "team": "ATL",
+   "elo": 1356.9
   },
   {
    "team": "TEN",
-   "elo": 1329.3
+   "elo": 1313.6
   },
   {
    "team": "ARI",
-   "elo": 1312.0
+   "elo": 1290.1
   },
   {
    "team": "MIA",
-   "elo": 1297.1
+   "elo": 1288.5
   }
  ],
  "edges": [],
- "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-12-25T20:25:15+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
+ "edge_note": "odds pull FAILED (HTTPError: HTTP Error 401: Unauthorized) at 2026-12-29T00:04:46+00:00 \u2014 prices below, if any, are stale. This is not an offseason signal.",
  "odds_status": {
-  "checked": "2026-12-25T20:25:15+00:00",
+  "checked": "2026-12-29T00:04:46+00:00",
   "ok": false,
   "error": "HTTPError: HTTP Error 401: Unauthorized",
   "rows": null,
@@ -810,7 +600,7 @@
   "source": "nflverse",
   "error": null,
   "rows": 7548,
-  "last_scored": "2026-12-24",
+  "last_scored": "2026-12-27",
   "last_scheduled": "2027-01-10",
   "dropped_franchises": [
    "OAK",
@@ -819,46 +609,46 @@
   ]
  },
  "backtest": {
-  "n": 4573,
+  "n": 4587,
   "acc": 64.9,
-  "brier": 0.2197,
-  "n_mkt": 4572,
+  "brier": 0.2198,
+  "n_mkt": 4586,
   "market_acc": 66.5,
   "acc_mkt": 64.9,
-  "n_disagree": 708,
-  "model_right_in_disagree": 45.1,
-  "market_right_in_disagree": 54.9
+  "n_disagree": 711,
+  "model_right_in_disagree": 44.9,
+  "market_right_in_disagree": 55.1
  },
  "cal": {
-  "n": 193,
+  "n": 207,
   "ties": 1,
   "weeks": 14,
-  "acc": 64.8,
-  "brier": 0.2098,
+  "acc": 64.7,
+  "brier": 0.2118,
   "buckets": [
    {
     "bucket": "0-40",
-    "n": 46,
-    "pred": 32.2,
-    "actual": 26.1
+    "n": 50,
+    "pred": 32.0,
+    "actual": 28.0
    },
    {
     "bucket": "40-50",
-    "n": 33,
-    "pred": 46.0,
-    "actual": 45.5
+    "n": 37,
+    "pred": 45.8,
+    "actual": 43.2
    },
    {
     "bucket": "50-60",
-    "n": 33,
-    "pred": 54.3,
-    "actual": 57.6
+    "n": 35,
+    "pred": 54.6,
+    "actual": 57.1
    },
    {
     "bucket": "60-+",
-    "n": 81,
-    "pred": 70.5,
-    "actual": 67.9
+    "n": 85,
+    "pred": 70.4,
+    "actual": 68.2
    }
   ],
   "market": {
@@ -870,12 +660,12 @@
    "disagree_market_right": 65.4
   },
   "first_vs_final": {
-   "n": 193,
-   "first_acc": 64.77,
-   "final_acc": 64.77,
-   "first_brier": 0.214,
-   "final_brier": 0.2098,
-   "n_moved": 179
+   "n": 207,
+   "first_acc": 64.73,
+   "final_acc": 64.73,
+   "first_brier": 0.2157,
+   "final_brier": 0.2118,
+   "n_moved": 183
   }
  }
 }
